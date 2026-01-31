@@ -1,0 +1,10 @@
+git add .
+git commit -m "Initial commit"
+
+
+https://github.com/YOUR_USERNAME/sns-app.git
+
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/sns-app.git
+
+
